@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "chat_agent": {
+      "agent_id": "699d73a2387a28c859a642e6",
+      "name": "Chat Agent",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    }
+  }
+}
